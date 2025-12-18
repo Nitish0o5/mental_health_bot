@@ -1,0 +1,11 @@
+
+---
+
+## 📦 requirements.txt
+
+```txt
+fastapi
+uvicorn
+streamlit
+requests
+pydantic
